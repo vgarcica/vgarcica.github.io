@@ -64,14 +64,14 @@ Co-author, with Eloy Sanz (URJC), of the Greenpeace Spain report *Cierre nuclear
 
 ### Reservoir volume forecasting
 
-Predictive model of the water stored in the reservoirs of Catalonia's internal river basins, developed as part of the PhD.
+Forecast of the water stored in the nine reservoirs of Catalonia's internal basins, built on a regional precipitation index. A Monte Carlo layer gives the probability of reaching each drought level within 12 months. Fully reproducible, with tests and step-by-step notebooks.
 
 ::: {.tags}
-[Time series]{.tag} [Machine learning]{.tag} [Python]{.tag}
+[Time series]{.tag} [Monte Carlo]{.tag} [Python]{.tag}
 :::
 
 ::: {.card-links}
-[Code on GitHub]{.soon} · [coming soon]{.soon}
+[Code on GitHub →](https://github.com/vgarcica/catalonia-reservoir-forecast)
 :::
 :::
 :::

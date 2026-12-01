@@ -16,7 +16,7 @@ My research combines simulation and optimisation to support decisions in energy,
 
 *The water–energy nexus of Catalonia facing the energy transition: hourly simulation, opportunistic desalination and multi-objective optimisation.* Universitat Politècnica de Catalunya. Supervisor: Dr. Pau Fonseca i Casas. Graded Excellent.
 
-[Defence slides (PDF, in Catalan)](files/thesis-defence-slides.pdf) · [Model code on GitHub](https://github.com/vgarcica/water-energy-nexus-cat-model)
+[Full text (TDX)](https://hdl.handle.net/10803/698765) · [Defence slides (PDF, in Catalan)](files/thesis-defence-slides.pdf) · [Model code on GitHub](https://github.com/vgarcica/water-energy-nexus-cat-model) · [Reservoir forecasting code](https://github.com/vgarcica/catalonia-reservoir-forecast)
 :::
 :::
 
@@ -29,21 +29,31 @@ My research combines simulation and optimisation to support decisions in energy,
 ## Journal articles
 
 ::: {.pub-list}
-- Fonseca, P.; García, J.; [García, V.]{.me} (2023). [Modeling SARS-CoV-2 true infections in Catalonia through a digital twin](https://doi.org/10.1002/adts.202200917). [*Advanced Theory and Simulations*, 6(7), 2200917.]{.venue}
-- Fonseca, P.; [García, V.]{.me}; García, J. (2023). [Modelling influenza and SARS-CoV-2 interaction: analysis for Catalonia region](https://doi.org/10.1177/17483026231186012). [*Journal of Algorithms & Computational Technology*, 17.]{.venue}
-- Fonseca, P.; García, J.; [García, V.]{.me}; Pi, X.; Wainer, G. (2022). [Formal modeling and simulation for SARS-CoV-2 containment scenarios in Catalonia](https://doi.org/10.1109/MCSE.2022.3186227). [*Computing in Science & Engineering*, 24(3), 86–90.]{.venue}
-- Fonseca, P.; García, J.; [García, V.]{.me}; Pi, X. (2021). [SARS-CoV-2 spread forecast dynamic model validation through digital twin approach, Catalonia case study](https://doi.org/10.3390/math9141660). [*Mathematics*, 9(14), 1660.]{.venue}
-- Fonseca, P.; [García, V.]{.me}; García, J. (2020). [SEIRD COVID-19 formal characterization and model comparison validation](https://doi.org/10.3390/app10155162). [*Applied Sciences*, 10(15), 5162.]{.venue}
+- Fonseca, P.; García Subirana, J.; [García, V.]{.me} (2023). [Modeling SARS-CoV-2 true infections in Catalonia through a digital twin](https://doi.org/10.1002/adts.202200917). [*Advanced Theory and Simulations*, 6(7), 2200917.]{.venue}
+- Fonseca, P.; [García, V.]{.me}; García Subirana, J. (2023). [Modelling influenza and SARS-CoV-2 interaction: analysis for Catalonia region](https://doi.org/10.1177/17483026231186012). [*Journal of Algorithms & Computational Technology*, 17.]{.venue}
+- Fonseca, P.; García Subirana, J.; [García, V.]{.me}; Pi, X.; Wainer, G. (2022). [Formal modeling and simulation for SARS-CoV-2 containment scenarios in Catalonia](https://doi.org/10.1109/MCSE.2022.3186227). [*Computing in Science & Engineering*, 24(3), 86–90.]{.venue}
+- Fonseca, P.; García Subirana, J.; [García, V.]{.me}; Pi, X. (2021). [SARS-CoV-2 spread forecast dynamic model validation through digital twin approach, Catalonia case study](https://doi.org/10.3390/math9141660). [*Mathematics*, 9(14), 1660.]{.venue}
+- Fonseca, P.; [García, V.]{.me}; García Subirana, J. (2020). [SEIRD COVID-19 formal characterization and model comparison validation](https://doi.org/10.3390/app10155162). [*Applied Sciences*, 10(15), 5162.]{.venue}
 :::
 
 ## Conference papers
 
 ::: {.pub-list}
 - [García, V.]{.me}; Fonseca, P. (2026). [Energy Transition and Sustainable Water Management in Catalonia: Towards a Holistic Simulation Model](https://link.springer.com/book/10.1007/978-3-032-21811-7). [*Decision Sciences*, DSA ISC 2025, Catania. Springer, pp. 124–138.]{.venue}
-- Fonseca, P.; García, J.; [García, V.]{.me}; Silva, J.; Roma, J.; Pi, X. (2020). [SDL cellular automaton COVID-19 conceptualization](https://doi.org/10.23919/GC-ElecEng48342.2020). [*2020 Global Congress on Electrical Engineering (GC-ElecEng)*, Valencia. IEEE, pp. 144–153.]{.venue}
+- Fonseca, P.; García Subirana, J.; [García, V.]{.me}; Silva, J.; Roma, J.; Pi, X. (2020). [SDL cellular automaton COVID-19 conceptualization](https://doi.org/10.23919/GC-ElecEng48342.2020). [*2020 Global Congress on Electrical Engineering (GC-ElecEng)*, Valencia. IEEE, pp. 144–153.]{.venue}
 :::
 
 ## Research projects
+
+::: {.entry}
+[2026–2029]{.when}
+
+::: {}
+**Streamlining Nature-Based Solutions for resilient and sustainable water management in the Mediterranean region**
+
+Researcher. International project funded by the PRIMA Foundation (Partnership for Research and Innovation in the Mediterranean Area), led by the National Technical University of Athens. Scientific coordinator: J. Morato.
+:::
+:::
 
 ::: {.entry}
 [2020]{.when}

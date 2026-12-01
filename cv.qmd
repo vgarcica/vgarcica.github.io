@@ -11,6 +11,16 @@ Physicist with a PhD in Statistics and Operations Research (UPC, 2026). I build 
 ## Experience
 
 ::: {.entry}
+[2026–present]{.when}
+
+::: {}
+**Researcher · PRIMA project**
+
+Nature-based solutions for resilient and sustainable water management in the Mediterranean (international project led by NTUA, Athens).
+:::
+:::
+
+::: {.entry}
 [2023–present]{.when}
 
 ::: {}

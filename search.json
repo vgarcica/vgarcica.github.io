@@ -11,7 +11,7 @@
     "href": "cv.html#experience",
     "title": "CV",
     "section": "Experience",
-    "text": "Experience\n\n2023–present\n\nLecturer · Universitat Politècnica de Catalunya\nDepartment of Statistics and Operations Research. Simulation (BSc) and Discrete Network Models (MSc), covering combinatorial optimisation and metaheuristics.\n\n\n\n2021–2026\n\nDoctoral researcher · UPC\nWater–energy nexus of Catalonia: hourly simulation, reservoir forecasting, multi-objective optimisation and opportunistic desalination.\n\n\n\n2020–2023\n\nResearcher · UPC\nCOVID-19 epidemiological simulation: SEIRD models, digital twin and cellular automata (SDL-PAND project)."
+    "text": "Experience\n\n2026–present\n\nResearcher · PRIMA project\nNature-based solutions for resilient and sustainable water management in the Mediterranean (international project led by NTUA, Athens).\n\n\n\n2023–present\n\nLecturer · Universitat Politècnica de Catalunya\nDepartment of Statistics and Operations Research. Simulation (BSc) and Discrete Network Models (MSc), covering combinatorial optimisation and metaheuristics.\n\n\n\n2021–2026\n\nDoctoral researcher · UPC\nWater–energy nexus of Catalonia: hourly simulation, reservoir forecasting, multi-objective optimisation and opportunistic desalination.\n\n\n\n2020–2023\n\nResearcher · UPC\nCOVID-19 epidemiological simulation: SEIRD models, digital twin and cellular automata (SDL-PAND project)."
   },
   {
     "objectID": "cv.html#education",
@@ -46,7 +46,7 @@
     "href": "research.html#phd-thesis",
     "title": "Research",
     "section": "PhD thesis",
-    "text": "PhD thesis\n\n2026\n\nEl nexe aigua-energia de Catalunya davant la transició energètica: simulació horària, dessalinització oportunista i optimització multi-objectiu\nThe water–energy nexus of Catalonia facing the energy transition: hourly simulation, opportunistic desalination and multi-objective optimisation. Universitat Politècnica de Catalunya. Supervisor: Dr. Pau Fonseca i Casas. Graded Excellent.\nDefence slides (PDF, in Catalan) · Model code on GitHub"
+    "text": "PhD thesis\n\n2026\n\nEl nexe aigua-energia de Catalunya davant la transició energètica: simulació horària, dessalinització oportunista i optimització multi-objectiu\nThe water–energy nexus of Catalonia facing the energy transition: hourly simulation, opportunistic desalination and multi-objective optimisation. Universitat Politècnica de Catalunya. Supervisor: Dr. Pau Fonseca i Casas. Graded Excellent.\nFull text (TDX) · Defence slides (PDF, in Catalan) · Model code on GitHub · Reservoir forecasting code"
   },
   {
     "objectID": "research.html#reports",
@@ -60,21 +60,21 @@
     "href": "research.html#journal-articles",
     "title": "Research",
     "section": "Journal articles",
-    "text": "Journal articles\n\n\nFonseca, P.; García, J.; García, V. (2023). Modeling SARS-CoV-2 true infections in Catalonia through a digital twin. Advanced Theory and Simulations, 6(7), 2200917.\nFonseca, P.; García, V.; García, J. (2023). Modelling influenza and SARS-CoV-2 interaction: analysis for Catalonia region. Journal of Algorithms & Computational Technology, 17.\nFonseca, P.; García, J.; García, V.; Pi, X.; Wainer, G. (2022). Formal modeling and simulation for SARS-CoV-2 containment scenarios in Catalonia. Computing in Science & Engineering, 24(3), 86–90.\nFonseca, P.; García, J.; García, V.; Pi, X. (2021). SARS-CoV-2 spread forecast dynamic model validation through digital twin approach, Catalonia case study. Mathematics, 9(14), 1660.\nFonseca, P.; García, V.; García, J. (2020). SEIRD COVID-19 formal characterization and model comparison validation. Applied Sciences, 10(15), 5162."
+    "text": "Journal articles\n\n\nFonseca, P.; García Subirana, J.; García, V. (2023). Modeling SARS-CoV-2 true infections in Catalonia through a digital twin. Advanced Theory and Simulations, 6(7), 2200917.\nFonseca, P.; García, V.; García Subirana, J. (2023). Modelling influenza and SARS-CoV-2 interaction: analysis for Catalonia region. Journal of Algorithms & Computational Technology, 17.\nFonseca, P.; García Subirana, J.; García, V.; Pi, X.; Wainer, G. (2022). Formal modeling and simulation for SARS-CoV-2 containment scenarios in Catalonia. Computing in Science & Engineering, 24(3), 86–90.\nFonseca, P.; García Subirana, J.; García, V.; Pi, X. (2021). SARS-CoV-2 spread forecast dynamic model validation through digital twin approach, Catalonia case study. Mathematics, 9(14), 1660.\nFonseca, P.; García, V.; García Subirana, J. (2020). SEIRD COVID-19 formal characterization and model comparison validation. Applied Sciences, 10(15), 5162."
   },
   {
     "objectID": "research.html#conference-papers",
     "href": "research.html#conference-papers",
     "title": "Research",
     "section": "Conference papers",
-    "text": "Conference papers\n\n\nGarcía, V.; Fonseca, P. (2026). Energy Transition and Sustainable Water Management in Catalonia: Towards a Holistic Simulation Model. Decision Sciences, DSA ISC 2025, Catania. Springer, pp. 124–138.\nFonseca, P.; García, J.; García, V.; Silva, J.; Roma, J.; Pi, X. (2020). SDL cellular automaton COVID-19 conceptualization. 2020 Global Congress on Electrical Engineering (GC-ElecEng), Valencia. IEEE, pp. 144–153."
+    "text": "Conference papers\n\n\nGarcía, V.; Fonseca, P. (2026). Energy Transition and Sustainable Water Management in Catalonia: Towards a Holistic Simulation Model. Decision Sciences, DSA ISC 2025, Catania. Springer, pp. 124–138.\nFonseca, P.; García Subirana, J.; García, V.; Silva, J.; Roma, J.; Pi, X. (2020). SDL cellular automaton COVID-19 conceptualization. 2020 Global Congress on Electrical Engineering (GC-ElecEng), Valencia. IEEE, pp. 144–153."
   },
   {
     "objectID": "research.html#research-projects",
     "href": "research.html#research-projects",
     "title": "Research",
     "section": "Research projects",
-    "text": "Research projects\n\n2020\n\nSDL-PAND: pandemic simulation to test containment strategies with cellular automata and intelligent agents using formal SDL languages\nResearcher. Funded by the UPC Centre for Development Cooperation. Coordinator: P. Fonseca."
+    "text": "Research projects\n\n2026–2029\n\nStreamlining Nature-Based Solutions for resilient and sustainable water management in the Mediterranean region\nResearcher. International project funded by the PRIMA Foundation (Partnership for Research and Innovation in the Mediterranean Area), led by the National Technical University of Athens. Scientific coordinator: J. Morato.\n\n\n\n2020\n\nSDL-PAND: pandemic simulation to test containment strategies with cellular automata and intelligent agents using formal SDL languages\nResearcher. Funded by the UPC Centre for Development Cooperation. Coordinator: P. Fonseca."
   },
   {
     "objectID": "index.html",
@@ -109,7 +109,7 @@
     "href": "projects.html#featured",
     "title": "Projects",
     "section": "Featured",
-    "text": "Featured\n\n\n\n\nOR Labs\nAn operations research web platform that I designed, built and deployed end to end. It hosts four interactive tools in English, Spanish and Catalan, free to use without signing up and with extended access for students. Front ends built with LLM-assisted development.\n\nPython Web apps Simulation Optimisation\n\n\norlabs.cloud →\n\n\n\n\n\n\nWater–energy nexus of Catalonia\nPhD project. An hourly simulation model integrating renewable generation, electricity demand, reservoirs and desalination, with multi-objective optimisation of transition scenarios (emissions, cost and water security). Proposes opportunistic desalination: desalinate when renewables are in surplus.\n\nHourly simulation Multi-objective Water\n\n\nSlides (PDF, Catalan) → Code on GitHub → Springer paper →\n\n\n\n\n\n\nAlmaraz nuclear phase-out\nCo-author, with Eloy Sanz (URJC), of the Greenpeace Spain report Cierre nuclear y transición energética: el caso de Almaraz (2026). I built the hourly electricity-market model: wholesale prices driven by gas prices, with battery damping calibrated on CAISO data, comparing closure and extension scenarios for Almaraz I and II.\n\nElectricity markets Scenario analysis Storage\n\n\nRead the report →\n\n\n\n\n\n\nReservoir volume forecasting\nPredictive model of the water stored in the reservoirs of Catalonia’s internal river basins, developed as part of the PhD.\n\nTime series Machine learning Python\n\n\nCode on GitHub · coming soon"
+    "text": "Featured\n\n\n\n\nOR Labs\nAn operations research web platform that I designed, built and deployed end to end. It hosts four interactive tools in English, Spanish and Catalan, free to use without signing up and with extended access for students. Front ends built with LLM-assisted development.\n\nPython Web apps Simulation Optimisation\n\n\norlabs.cloud →\n\n\n\n\n\n\nWater–energy nexus of Catalonia\nPhD project. An hourly simulation model integrating renewable generation, electricity demand, reservoirs and desalination, with multi-objective optimisation of transition scenarios (emissions, cost and water security). Proposes opportunistic desalination: desalinate when renewables are in surplus.\n\nHourly simulation Multi-objective Water\n\n\nSlides (PDF, Catalan) → Code on GitHub → Springer paper →\n\n\n\n\n\n\nAlmaraz nuclear phase-out\nCo-author, with Eloy Sanz (URJC), of the Greenpeace Spain report Cierre nuclear y transición energética: el caso de Almaraz (2026). I built the hourly electricity-market model: wholesale prices driven by gas prices, with battery damping calibrated on CAISO data, comparing closure and extension scenarios for Almaraz I and II.\n\nElectricity markets Scenario analysis Storage\n\n\nRead the report →\n\n\n\n\n\n\nReservoir volume forecasting\nForecast of the water stored in the nine reservoirs of Catalonia’s internal basins, built on a regional precipitation index. A Monte Carlo layer gives the probability of reaching each drought level within 12 months. Fully reproducible, with tests and step-by-step notebooks.\n\nTime series Monte Carlo Python\n\n\nCode on GitHub →"
   },
   {
     "objectID": "projects.html#tools-on-or-labs",

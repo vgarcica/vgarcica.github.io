@@ -84,6 +84,28 @@ COVID-19 epidemiological simulation: SEIRD models, digital twin and cellular aut
 :::
 :::
 
+## Conferences and awards
+
+::: {.entry}
+[2026]{.when}
+
+::: {}
+**WSC 2026 PhD Colloquium · Glasgow**
+
+*Opportunistic desalination: seawater desalination as a flexible load in an hourly water and energy digital twin.* Pitch and poster presenting the doctoral thesis results.
+
+[Poster (PDF)](files/wsc26-poster.pdf) · [Pitch slides (PDF)](files/wsc26-pitch-slides.pdf)
+:::
+:::
+
+::: {.entry}
+[2026]{.when}
+
+::: {}
+**ACM SIGSIM Student Travel Award** · Winter Simulation Conference 2026
+:::
+:::
+
 ## Skills
 
 ::: {.tags}

@@ -39,6 +39,7 @@ My research combines simulation and optimisation to support decisions in energy,
 ## Conference papers
 
 ::: {.pub-list}
+- [García, V.]{.me} (2026). Opportunistic desalination: simulating seawater desalination as a flexible load in an hourly water and energy digital twin. [*Proceedings of the 2026 Winter Simulation Conference*, PhD Colloquium (extended abstract), Glasgow. Eds. V. Ramamohan, A. Djanatliev, M. Fakhimi, C. Krejci, C. Ruiz Martin, B. S. Onggo and N. Mustafee.]{.venue} [Poster (PDF)](files/wsc26-poster.pdf) · [Pitch slides (PDF)](files/wsc26-pitch-slides.pdf)
 - [García, V.]{.me}; Fonseca, P. (2026). [Energy Transition and Sustainable Water Management in Catalonia: Towards a Holistic Simulation Model](https://link.springer.com/book/10.1007/978-3-032-21811-7). [*Decision Sciences*, DSA ISC 2025, Catania. Springer, pp. 124–138.]{.venue}
 - Fonseca, P.; García Subirana, J.; [García, V.]{.me}; Silva, J.; Roma, J.; Pi, X. (2020). [SDL cellular automaton COVID-19 conceptualization](https://doi.org/10.23919/GC-ElecEng48342.2020). [*2020 Global Congress on Electrical Engineering (GC-ElecEng)*, Valencia. IEEE, pp. 144–153.]{.venue}
 :::
